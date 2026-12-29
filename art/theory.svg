@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 530 215" fill="none">
+<defs><pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" stroke="#749ee0" opacity=".32"/></pattern><linearGradient id="fade"><stop stop-color="white" stop-opacity="0"/><stop offset=".24" stop-color="white"/><stop offset=".86" stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/></linearGradient><mask id="m"><rect width="530" height="215" fill="url(#fade)"/></mask></defs>
+<rect width="530" height="215" fill="url(#grid)" mask="url(#m)"/>
+<g stroke="#749cdf" stroke-width="1.5"><path d="M76 166H486M92 177V29"/><path d="M92 87H475M154 37v130M220 45v122" stroke-dasharray="5 6"/></g>
+<path d="M92 166H153V87H475" stroke="#648edc" stroke-width="2" stroke-dasharray="7 5"/>
+<path d="M92 166H153C177 166 177 32 220 32S262 112 301 112S343 75 377 75S405 91 430 91S452 87 476 87" stroke="#2a61c7" stroke-width="3"/>
+<path d="M153 166C190 166 198 87 316 87H475" stroke="#128386" stroke-width="2.5"/>
+<g stroke="#2a61c7" stroke-width="2" fill="white"><circle cx="153" cy="166" r="5"/><circle cx="220" cy="32" r="5"/><circle cx="301" cy="112" r="5"/><circle cx="377" cy="75" r="4"/><circle cx="475" cy="87" r="4"/></g></svg>
