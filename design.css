@@ -134,9 +134,15 @@ h3{font-size:1.11rem}.abstract{font-size:.95rem;-webkit-line-clamp:3}
 .gate form{padding:24px 32px 28px}
 .gate h1{font-size:1.6rem;margin:0 0 9px}
 .gate p{font-size:1rem;line-height:1.7;color:#4c6485}
-.gate label{display:flex;align-items:center;border:1px solid #cedbed;border-radius:10px;margin:20px 0 12px;padding:13px;color:#526888;gap:9px}
-.gate label:focus-within{outline:2px solid var(--blue)}
-.gate input{min-width:0;width:100%;outline:none;border:none}
+.gate .keyField{display:flex;align-items:center;border:1px solid #cedbed;border-radius:10px;margin:20px 0 12px;padding:13px;color:#526888;gap:9px}
+.gate .keyField:focus-within{outline:2px solid var(--blue)}
+.gate .keyField input{min-width:0;width:100%;outline:none;border:none}
+.rememberKey{margin:14px 0 18px;line-height:1.55}
+.rememberKey label{display:inline-flex;align-items:center;cursor:pointer;gap:9px;color:#1e3961;font-size:.96rem;font-weight:600;min-height:26px}
+.rememberKey input{margin:0;width:17px;height:17px;accent-color:var(--blue);cursor:pointer}
+.rememberKey span{display:block;margin:3px 0 0 26px;color:#526888;font-size:.85rem}
+.saveWarning{display:flex;gap:14px;align-items:center;justify-content:center;color:#814208;background:#fff5df;padding:12px 18px;font-size:.94rem}
+.saveWarning button{color:#1444a0;white-space:nowrap}
 .gate button{justify-content:center;width:100%;height:47px;font-size:1rem}
 .gate small{color:#61728d;display:flex;gap:6px;justify-content:center;align-items:center;margin-top:18px;font-size:.875rem}
 .gate [role=alert]{margin:0 0 14px;color:#a3302c}
